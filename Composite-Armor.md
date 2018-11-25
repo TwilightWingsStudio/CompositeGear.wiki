@@ -10,7 +10,8 @@ Composite armor comes in three variations:
 Each tier should be crafted from previous, have higher PVs. But... Require more materials to be crafted.  
 But requires more materials to build.
 
-### Light
+Light
+---------------
 Light is more like vanilla iron armor but better.  
 
 | Part Name | Protection | Toughness  | Durability |
@@ -20,8 +21,10 @@ Light is more like vanilla iron armor but better.
 | Leggings  | 4          | 1          | 768        |
 | Boots     | 2          | 1          | 512        |
 
-### Medium
-Medium is better than diamond armor.  
+Enchantability: 12
+
+Medium
+--------------- 
 
 | Part Name | Protection | Toughness  | Durability |
 | --------- | ---------- | ---------- | ---------- |
@@ -30,8 +33,12 @@ Medium is better than diamond armor.
 | Leggings  | 6          | 2          | 768        |
 | Boots     | 3          | 2          | 768        |
 
-### Heavy
-Heavy provides maximum PVs.
+Enchantability: 12
+
+Heavy
+---------------
+These things turn you into heavy jaggernaut! Heavy provides maximum PVs.  
+Helmet includes air mask functionality.
 
 | Part Name | Protection | Toughness  | Durability |
 | --------- | ---------- | ---------- | ---------- |
@@ -39,3 +46,5 @@ Heavy provides maximum PVs.
 | Chestplate| 10         | 3          | 1280       |
 | Leggings  | 7          | 3          | 1024       |
 | Boots     | 4          | 3          | 1024       |
+
+Enchantability: 12
