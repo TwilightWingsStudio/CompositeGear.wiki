@@ -10,7 +10,7 @@ Composite armor comes in three variations:
 Each tier should be crafted from previous, have higher PVs. But... Require more materials to be crafted.  
 But requires more materials to build.
 
-As additional feature. All part of this armor colorable in a same way as leather armor.
+As additional feature. Each part of this armor is colorable in a same way as leather armor.
 
 Light
 ---------------
