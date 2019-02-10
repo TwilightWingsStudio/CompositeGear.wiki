@@ -1,5 +1,7 @@
 **Respirators** - special devices that can protect you from inhaling everything than clean air.
 
+--------
+
 In context of mod they can restore your oxygen level underwater using air cells.  
 There can be used cells from two tech mods:
 * IC2 Experimental
