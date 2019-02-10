@@ -1,5 +1,7 @@
 **Composite Armor** - armor type crafted using variety of components. Most useable - advanced alloy plates. **This armor REINFORCES YOU!**
 
+--------
+
 **PVs** - Protection Values.
 
 Composite armor comes in three variations:
