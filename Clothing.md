@@ -4,4 +4,10 @@
 
 All the clothing items can be colored.
 
-Balaclava Mask, Felt Boots, Shemagh Mask, Ushanka Hat, Wool Pants, Wool Jersey
+There are several items:
+ - Balaclava Mask
+ - Felt Boots
+ - Shemagh Mask
+ - Ushanka Hat
+ - Wool Pants
+ - Wool Jersey
