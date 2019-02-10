@@ -1,11 +1,13 @@
 [Home][home]
 
-# Items
+## Items
 * [Clothing][clothing]
 * [Composite Armor][comparmor]
 * [Respirators][respirators]
-* [Melee Weapons][melee]
-* [Ranged Weapons][ranged]
+
+## Weapons
+* [Melee][melee]
+* [Ranged][ranged]
 
 [home]: https://github.com/TwilightWingsStudio/CompositeGear/wiki/Home
 [clothing]: https://github.com/TwilightWingsStudio/CompositeGear/wiki/Clothing
