@@ -1,6 +1,6 @@
 [Home][home]
 
-# Features
+# Items
 * [Composite Armor][comparmor]
 * [Respirators][respirators]
 
