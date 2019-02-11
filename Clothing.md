@@ -25,4 +25,4 @@ Special Clothing
 --------
 There are only one type - Shemagh Mask.
 
-If you have AppleCore installed it will save your hunger in hot biomes like desert.
+If you have AppleCore installed it will save your hunger in hot biomes like Desert.
