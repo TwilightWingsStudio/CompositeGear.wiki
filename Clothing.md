@@ -1,9 +1,13 @@
-**Clothing** - equipment you can wear on yourself
+**Clothing** - equipment you can wear on yourself.
 
 --------
 
 All the clothing items can be colored.
-Every item give +1 protection.
+Every item gives +1 protection.
+
+Clothing are decorative things but they may become functional if you have certain mods installed:
+ - AppleCore
+ - Tough As Nails
 
 Warm Clothing
 --------
