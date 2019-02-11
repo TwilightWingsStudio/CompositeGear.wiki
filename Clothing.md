@@ -11,7 +11,7 @@ Clothing are decorative things but they may become functional if you have certai
 
 Warm Clothing
 --------
-If TAN installed then this type of clothing will actually give you warm.  
+If TAN installed then this type of clothing will actually give you warmth.  
 If AppleCore installed the it will save your hunger in cold biomes like Snowy Taiga.
 
 There are several types of warm clothing:
