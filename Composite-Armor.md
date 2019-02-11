@@ -25,7 +25,7 @@ Light is more like vanilla iron armor but better.
 | Leggings  | 4          | 1          | 768        |
 | Boots     | 2          | 1          | 512        |
 
-Enchantability: 12
+Enchantability: ``12``
 
 Medium
 --------------- 
@@ -37,7 +37,7 @@ Medium
 | Leggings  | 6          | 2          | 768        |
 | Boots     | 3          | 2          | 768        |
 
-Enchantability: 12
+Enchantability: ``12``
 
 Heavy
 ---------------
@@ -51,4 +51,4 @@ Helmet includes air mask functionality.
 | Leggings  | 7          | 3          | 1024       |
 | Boots     | 4          | 3          | 1024       |
 
-Enchantability: 12
+Enchantability: ``12``
