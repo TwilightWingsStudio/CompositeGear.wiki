@@ -5,8 +5,6 @@
 All the clothing items can be colored.
 Every item give +1 protection.
 
-There are several items:
-
 Warm Clothing
 --------
 Warm clothing gives you bonuses if you have Tough As Nails and/or AppleCore installed.  
