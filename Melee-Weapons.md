@@ -1,3 +1,7 @@
+**Melee Weapons** - closerange weapons using power of your hands to damage the target.
+
+--------
+
 There are several melee weapons:
 
 | Weapon           | Attack Damage | Attack Speed | Durability |
