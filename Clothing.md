@@ -9,8 +9,8 @@ There are several items:
 
 Warm Clothing
 --------
-Warm clothing gives you bonuses if you have Tough As Nails and/or AppleCore installed.
-In case of TAN clothing will give you warm.
+Warm clothing gives you bonuses if you have Tough As Nails and/or AppleCore installed.  
+In case of TAN clothing will give you warm.  
 In case of AppleCore it will save your hunger in cold biomes like Snowy Taiga.
 
 There are several types of warm clothing:
