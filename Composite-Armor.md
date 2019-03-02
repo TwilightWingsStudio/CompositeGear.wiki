@@ -9,8 +9,7 @@ Composite armor comes in three variations:
  - [Medium](https://github.com/TwilightWingsStudio/CompositeGear/wiki/Composite-Armor#medium)
  - [Heavy](https://github.com/TwilightWingsStudio/CompositeGear/wiki/Composite-Armor#heavy)
 
-Each tier should be crafted from previous, have higher PVs. But... Require more materials to be crafted.  
-But requires more materials to build.
+Each tier should be crafted from previous, have higher PVs. But... Requires more materials to be crafted.  
 
 As additional feature. Each part of this armor is colorable in a same way as leather armor.
 
