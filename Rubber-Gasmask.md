@@ -1,3 +1,9 @@
-Does same thing as [Respirators][respirators].
+Does same thing as [Respirators][respirators]. Cheap and effective.
+
+Slot: Head  
+Durability: 128  
+Protection: 1  
+Min Air: 20  
+Enchantability: 15
 
 [respirators]: https://github.com/TwilightWingsStudio/CompositeGear/wiki/Respirators
