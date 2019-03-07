@@ -1,5 +1,7 @@
 Does same thing as [Respirators][respirators]. Cheap and effective.
 
+Stats
+--------------
 Slot: Head  
 Durability: 128  
 Protection: 1  
