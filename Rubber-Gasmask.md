@@ -1,4 +1,5 @@
-Does same thing as [Respirators][respirators]. Cheap and effective.
+Does same thing as [Respirators][respirators]. Cheap and effective.  
+Available since mod is for 1.12.2.
 
 Stats
 --------------
