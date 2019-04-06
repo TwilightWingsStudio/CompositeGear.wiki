@@ -12,3 +12,5 @@ There are several melee weapons:
 | Composite Sword  | 6             | 1.6          | 1536       |
 
 Enchantability is ``12`` for all the weapons.
+
+Composite Sword can be colored using dyes in a same way as armor.
