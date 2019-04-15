@@ -11,7 +11,7 @@ Enchantability: 15
 
 Special Ability
 --------------
-Since 1.12.2-1.7 it is also IC2-compatible hazmat part.  
+Since version ``1.12.2-1.7`` it is also IC2-compatible hazmat part.  
 That means it may be worn instead of IC2 Scuba Helmet. It will protect you against radiation when you have radioactive items. But it won't protect against lava/fire/electricity/suffocating in wall. Done for balancing because IC2 hazmat is too OP.
 
 [respirators]: https://github.com/TwilightWingsStudio/CompositeGear/wiki/Respirators
