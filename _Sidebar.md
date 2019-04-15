@@ -2,6 +2,7 @@
 
 ## Items
 * [Clothing][clothing]
+* [Padded Armor][paddedarmor]
 * [Composite Armor][comparmor]
 * [Respirators][respirators]
 * [Rubber Gasmask][rubbergasmask]
@@ -12,6 +13,7 @@
 
 [home]: https://github.com/TwilightWingsStudio/CompositeGear/wiki/Home
 [clothing]: https://github.com/TwilightWingsStudio/CompositeGear/wiki/Clothing
+[paddedarmor]: https://github.com/TwilightWingsStudio/CompositeGear/wiki/Composite-Armor
 [comparmor]: https://github.com/TwilightWingsStudio/CompositeGear/wiki/Composite-Armor
 [respirators]: https://github.com/TwilightWingsStudio/CompositeGear/wiki/Respirators
 [rubbergasmask]: https://github.com/TwilightWingsStudio/CompositeGear/wiki/Rubber-Gasmask
