@@ -12,6 +12,7 @@ Composite armor comes in three variations:
 Each tier should be crafted from previous, have higher PVs. But... Requires more materials to be crafted.  
 
 As additional feature. Each part of this armor is colorable in a same way as leather armor.
+Also... If IC2 installed the armor will work together with Magnetizer.
 
 Light
 ---------------
