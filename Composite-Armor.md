@@ -15,7 +15,7 @@ As additional feature. Each part of this armor is colorable in a same way as lea
 
 Light
 ---------------
-Light is more like vanilla iron armor but better.  
+In 1.12.2 mod version was introduced light version of composite armor. You should craft this armor to upgrade it into heavier version with additional crafting components. Light is more like vanilla iron armor but better.
 
 | Part Name | Protection | Toughness  | Durability |
 | --------- | :--------: | :--------: | :--------: |
@@ -28,6 +28,7 @@ Enchantability: ``12``
 
 Medium
 --------------- 
+Stats are inspired from IC2 composite armor. It makes this armor even better than diamond. It is something between diamond and nano armor. Maybe even better than nano.
 
 | Part Name | Protection | Toughness  | Durability |
 | --------- | :--------: | :--------: | :--------: |
