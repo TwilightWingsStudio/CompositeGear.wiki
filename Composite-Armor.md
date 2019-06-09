@@ -16,7 +16,9 @@ Also... If IC2 installed the armor will work together with Magnetizer.
 
 Light
 ---------------
-In 1.12.2 mod version was introduced light version of composite armor. You should craft this armor to upgrade it into heavier version with additional crafting components. Light is more like vanilla iron armor but better.
+In 1.12.2 mod version was introduced light version of composite armor. You should craft this armor to upgrade it into heavier version with additional crafting components. Light is more like vanilla iron armor but better.  
+
+Also... Don't fall into lava. You have low chances to survive. It will burn you fast.
 
 | Part Name | Protection | Toughness  | Durability |
 | --------- | :--------: | :--------: | :--------: |
@@ -29,7 +31,7 @@ Enchantability: ``12``
 
 Medium
 --------------- 
-Stats are inspired from IC2 composite armor. It makes this armor even better than diamond. It is something between diamond and nano armor. Maybe even better than nano.
+Stats are inspired from IC2 composite armor. It makes this armor even better than diamond. It is something between diamond and nano armor. Maybe even better than nano. 
 
 | Part Name | Protection | Toughness  | Durability |
 | --------- | :--------: | :--------: | :--------: |
@@ -42,7 +44,8 @@ Enchantability: ``12``
 
 Heavy
 ---------------
-These things turn you into heavy jaggernaut! Heavy provides maximum PVs.  
+These things turn you into heavy jaggernaut! Heavy provides maximum PVs. Can be good choice even for end-game.  
+High chance to survive when you fall into lava. With full HP you have like 15-20 SECONDS to reach the coast.  
 Helmet includes air mask functionality.
 
 | Part Name | Protection | Toughness  | Durability |
