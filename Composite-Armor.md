@@ -45,8 +45,12 @@ Enchantability: ``12``
 Heavy
 ---------------
 These things turn you into heavy jaggernaut! Heavy provides maximum PVs. Can be good choice even for end-game.  
-High chance to survive when you fall into lava. With full HP you have like 15-20 SECONDS to reach the coast.  
-Helmet includes air mask functionality.
+
+Facts:
+ - Helmet includes air mask functionality.
+ - High chance to survive when you fall into lava. With full HP you have like 15-20 SECONDS to reach the coast.  
+ - Full set in total gives you 25P and 12T.
+ - While wearing set and having full HP you can survive one attack that deals ``49.9`` damage points.
 
 | Part Name | Protection | Toughness  | Durability |
 | --------- | :--------: | :--------: | :--------: |
